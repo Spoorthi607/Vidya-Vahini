@@ -1,0 +1,23 @@
+{
+  "rules": {
+    "routes": {
+      "$routeId": {
+        ".read": true,
+        ".write": "auth != null",
+        "pings": {
+          "$pingId": {
+            ".validate": "newData.hasChildren(['routeId','stopName','createdAt','createdBy'])"
+          }
+        }
+      }
+    },
+    "safeReach": {
+      "$routeId": {
+        "$userId": {
+          ".read": "auth != null",
+          ".write": "auth != null && auth.uid == $userId"
+        }
+      }
+    }
+  }
+}

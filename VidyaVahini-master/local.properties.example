@@ -1,0 +1,10 @@
+# Copy this file to local.properties and fill in your real keys.
+# Android Studio may already create sdk.dir automatically.
+
+MAPS_API_KEY=YOUR_GOOGLE_MAPS_ANDROID_API_KEY
+
+FIREBASE_API_KEY="AIzaSyABdZFwhUOcyKhREA0jfTbmYlyUZtuwC1E"
+FIREBASE_APP_ID=1:510212191584:android:28bc4fe5928d351b669a05
+FIREBASE_PROJECT_ID="vidya-vahini-ddcb3"
+FIREBASE_DATABASE_URL=https:"https://vidya-vahini-ddcb3-default-rtdb.firebaseio.com"
+FIREBASE_STORAGE_BUCKET= "vidya-vahini-ddcb3.firebasestorage.app"
